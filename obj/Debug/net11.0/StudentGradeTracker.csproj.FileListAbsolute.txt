@@ -1,0 +1,16 @@
+C:\Users\Nature\StudentGradeTracker\bin\Debug\net11.0\StudentGradeTracker.exe
+C:\Users\Nature\StudentGradeTracker\bin\Debug\net11.0\StudentGradeTracker.deps.json
+C:\Users\Nature\StudentGradeTracker\bin\Debug\net11.0\StudentGradeTracker.runtimeconfig.json
+C:\Users\Nature\StudentGradeTracker\bin\Debug\net11.0\StudentGradeTracker.runtimeconfig.dev.json
+C:\Users\Nature\StudentGradeTracker\bin\Debug\net11.0\StudentGradeTracker.dll
+C:\Users\Nature\StudentGradeTracker\bin\Debug\net11.0\StudentGradeTracker.pdb
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.AssemblyInfoInputs.cache
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.AssemblyInfo.cs
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.csproj.CoreCompileInputs.cache
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.dll
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\refint\StudentGradeTracker.dll
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.pdb
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentGradeTracker.genruntimeconfig.cache
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\ref\StudentGradeTracker.dll
+C:\Users\Nature\StudentGradeTracker\obj\Debug\net11.0\StudentG.5DF4E11B.Up2Date
